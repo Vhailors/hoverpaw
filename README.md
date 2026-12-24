@@ -21,6 +21,8 @@ December 24, 2026. From an element's words alone, Hoverpaw's search named the ri
 
 **Method.** We opened the 12 public pages of hoverpaw.com in Chromium and took every visible heading, paragraph, list item, link, button and table cell with words of its own. For each one we gave the first 80 characters to the search in our companion, the part that runs in your repository, on the same version of the code the site was running. No AI model took part. Afterwards we checked each single-line answer against the page's own files.
 
-**What went wrong.** Most of the 30 wrong answers have one cause: the same words also appear elsewhere as a heading, and the search prefers that form. Twelve were links in the docs' own menu.
+**What went wrong.** Most of the 30 wrong answers have one cause: the same words also appear elsewhere as a heading, and the search preferred that form. Twelve were links in the docs' own menu.
+
+**What we changed.** The same day we stopped the search from preferring headings and told it to leave test files out. On the same 467 elements it then named the right line for 348, asked for 96, found nothing for 21 and named a wrong line for 2.
 
 **Limits.** One site is a small sample, and it's our own. A site with more repeated labels would score lower. On Vite and React sites, Hoverpaw's plugin writes the file and line on each element, so nothing has to be searched for; this test did not measure that.
