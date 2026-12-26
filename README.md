@@ -4,7 +4,7 @@ A browser extension and desktop app for people who build websites. Point at any 
 
 Hoverpaw is in development and can't be installed yet. The buddy's code will be published here with the first release; until then this page holds the method and results of our own tests.
 
-Proposed prices a month, VAT included, as of December 24, 2026: Free $0 with your own Claude key, Pro $20, Max $100.
+Free: $0 with your own Claude key. Pro is not yet on sale. The proposed price is $20 a month including VAT.
 
 Website and waitlist: [hoverpaw.com](https://hoverpaw.com)
 
